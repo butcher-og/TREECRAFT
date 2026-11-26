@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-primary: #f7f8fa;
+    --bg-panel: #ffffff;
+    --bg-surface: #f1f3f7;
+    --bg-elevated: #ffffff;
+    --border-subtle: rgba(15, 23, 42, 0.08);
+    --border-strong: rgba(15, 23, 42, 0.16);
+    --text-primary: #09090b;
+    --text-secondary: #52525b;
+    --text-muted: #71717a;
+    --grid-dot: rgba(15, 23, 42, 0.075);
+    --accent: #6d28d9;
+  }
+
+  .dark {
+    --bg-primary: #09090b;
+    --bg-panel: #101014;
+    --bg-surface: #17171d;
+    --bg-elevated: #1c1c24;
+    --border-subtle: rgba(255, 255, 255, 0.075);
+    --border-strong: rgba(255, 255, 255, 0.14);
+    --text-primary: #f4f4f5;
+    --text-secondary: #a1a1aa;
+    --text-muted: #71717a;
+    --grid-dot: rgba(255, 255, 255, 0.055);
+    --accent: #8b5cf6;
+  }
+
+  body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.canvas-grid-bg {
+  background-image: radial-gradient(var(--grid-dot) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+.studio-spotlight {
+  background-image: radial-gradient(
+    ellipse 70% 45% at 50% 0%,
+    rgba(139, 92, 246, 0.09),
+    transparent 70%
+  );
+}
+
+/* Custom thin scrollbars */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(161, 161, 170, 0.22);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(161, 161, 170, 0.42);
+}
